@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.jsonl*
+.env
+CodexBackups/
+codex-backup-*/
+codex-restored-*/
+.crm-incomplete-*/
